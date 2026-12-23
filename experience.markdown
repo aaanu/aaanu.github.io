@@ -6,12 +6,17 @@ permalink: /experience/
 
 <h2 class="page-header"> 👩‍💻 my professional experience</h2>
 
-I'm currently a full stack Software Engineer at Reddit in New York City, NY.
+I'm currently a full stack Senior Software Engineer at Betterment in New York City, NY.
+
+## Betterment
+_May 2025 - now_
+
+I'm currently a Senior Software Engineer on the Advisor Solutions team at [Betterment](https://www.betterment.com). I work across two main areas: fees, building tools that help financial advisors independently manage client charges, schedules, and downloads; and feeds, developing systems that deliver daily custodial data files to our partners over SFTP. My day-to-day work spans Ruby on Rails, Python, TypeScript, React, SQL, and Airflow.
 
 ## Reddit
-_May 2021 - now_
+_May 2021 - April 2025_
 
-I'm an engineer on the Safety Tools team at [Reddit](https://www.reddit.com/). I work on making Reddit a safer and fairer place to be by empowering Reddit's safety agents to process the thousands of reports made by users about content on the site.
+I was an engineer on the Safety Tools team at [Reddit](https://www.reddit.com/) and I was promoted to Senior Engineer in July 2024. My team worked to make Reddit a safer and fairer place by building tools that empowered safety agents to review and process thousands of user reports about content on the platform. I worked across several areas, including copyright infringement, CSAM/NCIM reporting, EU Digital Services Act (DSA) compliance, and appeals. Outside of engineering, I spent a year as a Women in Engineering ERG lead and got involved in mentorship, both learning from some of the best senior and staff engineers I've worked with and becoming a mentor myself for the first time. My primary languages were Python and TypeScript.
 
 ## Etsy
 _May 2018 - April 2021_
